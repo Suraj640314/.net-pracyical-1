@@ -1,1 +1,0 @@
-# .net-pracyical-1
